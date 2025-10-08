@@ -1,0 +1,12 @@
+package com.example.contactform.service;
+
+import com.example.contactform.dto.ContactDTO;
+import java.util.List;
+
+public interface ContactService {
+    ContactDTO createContact(ContactDTO contactDTO);
+    List<ContactDTO> getAllContacts();
+    ContactDTO getContactById(Long id);
+    ContactDTO updateContact(Long id, ContactDTO contactDTO);
+    void deleteContact(Long id);
+}
